@@ -1,0 +1,9 @@
+/vendor/
+/candy
+/output/
+.DS_Store
+*.log
+candy
+/.agents/
+/.commandcode/
+*.json
